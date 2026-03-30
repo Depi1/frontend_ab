@@ -1,0 +1,166 @@
+/* ===========================
+   CAREER.CSS — AB Cargo
+   =========================== */
+
+/* ===== CAREER SECTION ===== */
+.career-section {
+    padding: 80px 0;
+    background-color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.career-section::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    left: -120px;
+    width: 500px;
+    height: 500px;
+    background: rgba(190, 48, 48, 0.07);
+    transform: rotate(45deg);
+    border-radius: 80px;
+    pointer-events: none;
+}
+
+.career-section::after {
+    content: "";
+    position: absolute;
+    bottom: -100px;
+    right: -100px;
+    width: 380px;
+    height: 380px;
+    background: rgba(190, 48, 48, 0.05);
+    transform: rotate(30deg);
+    border-radius: 60px;
+    pointer-events: none;
+}
+
+.career-title {
+    text-align: center;
+    font-weight: 800;
+    font-size: 42px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.career-title span {
+    color: #be3030;
+}
+
+.career-subtitle {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 50px 0 40px;
+    position: relative;
+}
+
+.career-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    position: relative;
+}
+
+.career-card {
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    background: transparent;
+    border-radius: 18px;
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+.career-icon {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.career-icon img {
+    width: 160px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.35s ease;
+}
+
+.career-card h4 {
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    transition: transform 0.35s ease;
+}
+
+.career-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+    transition: transform 0.35s ease;
+}
+
+.career-card:hover {
+    background: #ffffff;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+    transform: translateY(-8px);
+}
+
+.career-card:hover h4,
+.career-card:hover p {
+    transform: translateY(-4px);
+}
+
+.career-card:hover .career-icon img {
+    transform: scale(1.05);
+}
+
+/* ===== POSISI SECTION ===== */
+.posisi-section {
+    padding-bottom: 80px;
+    position: relative;
+    background: linear-gradient(180deg, #fff 0%, #fdf5f5 100%);
+}
+
+.posisi-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #be3030 0%, transparent 100%);
+    opacity: 0.15;
+}
+
+.posisi-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.posisi-line {
+    width: 250px;
+    border-top: 2px solid #e5e5e5;
+    margin-bottom: 25px;
+}
+
+.posisi-table th {
+    font-weight: 600;
+    color: #000;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.posisi-table td {
+    vertical-align: middle;
+}
+
+.posisi-empty {
+    padding: 40px 0;
+    color: #888;
+    font-style: italic;
+}

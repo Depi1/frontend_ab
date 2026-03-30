@@ -1,0 +1,362 @@
+/* ===============================
+   ABOUT SECTION
+================================ */
+
+.about-section {
+    position: relative;
+    padding: 50px;
+    background: linear-gradient(
+        135deg,
+        #f9f9f9 0%,
+        #ffffff 50%,
+        #f2f2f2 100%
+    );
+    overflow: hidden;
+}
+
+/* shape miring */
+.about-section::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    left: -150px;
+    width: 500px;
+    height: 500px;
+    background: rgba(190, 48, 48, 0.08);
+    transform: rotate(45deg);
+    border-radius: 80px;
+}
+
+/* badge kecil */
+.about-badge {
+    display: inline-block;
+    padding: 6px 16px;
+    background: rgba(190, 48, 48, 0.1);
+    color: #be3030;
+    font-weight: 600;
+    border-radius: 30px;
+    margin-bottom: 15px;
+}
+
+/* title */
+.about-title {
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.about-title span {
+    color: #be3030;
+}
+
+/* desc */
+.about-desc {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* list */
+.about-list {
+    list-style: none;
+    padding: 0;
+}
+
+.about-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.about-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #be3030;
+    font-weight: bold;
+}
+
+/* card */
+.about-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    position: relative;
+}
+
+.about-card h4 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* ===============================
+   PRINCIPLE SECTION
+================================ */
+
+.principle-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 90px;
+}
+
+.section-title span {
+    color: #be3030;
+}
+
+.principle-wrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    text-align: center;
+}
+
+/* garis horizontal */
+.principle-line {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #555;
+    z-index: 1;
+}
+
+/* item */
+.principle-item {
+    position: relative;
+    z-index: 2;
+}
+
+.principle-icon img {
+    width: 60px;
+    height: 60px;
+}
+
+
+/* garis turun */
+.principle-connector {
+    width: 3px;
+    height: 40px;
+    background: #555;
+    margin: 0 auto;
+}
+
+/* icon box */
+.principle-icon {
+    width: 80px;
+    height: 80px;
+    background: #ff0000;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 34px;
+}
+
+.principle-item:hover .principle-icon {
+    transform: translateY(-6px);
+    transition: 0.3s ease;
+}
+
+
+/* text */
+.principle-item p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* hover effect */
+.principle-item:hover .principle-icon {
+    transform: translateY(-6px);
+    transition: 0.3s ease;
+}
+
+/* ================= KENAPA HARUS KAMI? ===================*/
+.why-us {
+  padding: 100px 8%;
+  background: linear-gradient(135deg, #f8f9fa, #eef1f4);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 70px;
+}
+
+.section-title span {
+    color: #c62828;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.why-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 50px 30px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 45px rgba(198,40,40,0.25);
+}
+
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background: #c62828;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  margin: 0 auto 25px;
+}
+
+.why-card h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.why-card p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.7;
+}
+
+/* ================= LEGAL SECTION ================= */
+
+.legal-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #f7f8fa, #eef1f5);
+}
+
+.legal-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    color: #2d3436;
+}
+
+/* CARD */
+.legal-card-v2 {
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    height: 100%;
+}
+
+.legal-card-v2:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 30px 70px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+.legal-img {
+    position: relative;
+    padding: 20px;
+    background: #f9fafb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.legal-img img {
+    max-height: 220px;
+    width: auto;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+.legal-card-v2:hover .legal-img img {
+    transform: scale(1.05);
+}
+
+/* BODY */
+.legal-body {
+    padding: 22px;
+    text-align: center;
+}
+
+.legal-body h5 {
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #2d3436;
+}
+
+.legal-body span {
+    font-size: 14px;
+    color: #636e72;
+}
+
+/* PDF BADGE */
+.badge-pdf {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    background: #be3030;
+    color: #fff;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+/* LINK RESET */
+.link-card {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 992px) {
+    .principle-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .principle-line {
+        display: none;
+    }
+
+    .principle-connector {
+        display: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .principle-wrapper {
+        grid-template-columns: 1fr;
+    }
+}

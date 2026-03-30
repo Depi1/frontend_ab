@@ -1,0 +1,35 @@
+
+
+/* CABANG HORIZONTAL */
+.branch-scroll {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    margin-bottom: 100px;
+    scroll-behavior: smooth;
+}
+
+.branch-scroll .contact-card {
+    min-width: 320px;
+    flex-shrink: 0;
+}
+
+.branch-scroll::-webkit-scrollbar {
+    height: 8px;
+}
+
+.branch-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+/* MAP & VIDEO */
+.contact-map iframe,
+.contact-video iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 16px;
+    border: none;
+    margin-bottom: 50px;
+}
